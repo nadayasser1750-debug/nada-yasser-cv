@@ -1,0 +1,180 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Nada Yasser Abdellatif | CV</title>
+<style>
+  :root {
+    --navy: #142b45;
+    --blue: #2878c7;
+    --text: #263445;
+    --muted: #617184;
+    --line: #dce4ed;
+    --pale: #f2f6fa;
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    padding: 28px 14px;
+    background: #eaf0f6;
+    color: var(--text);
+    font-family: Arial, Helvetica, sans-serif;
+    line-height: 1.45;
+  }
+  .cv {
+    width: min(850px, 100%);
+    margin: 0 auto;
+    background: #fff;
+    box-shadow: 0 8px 28px rgba(20,43,69,.12);
+  }
+  header {
+    background: var(--navy);
+    color: #fff;
+    padding: 30px 38px 25px;
+    border-bottom: 5px solid var(--blue);
+  }
+  h1 { margin: 0 0 5px; font-size: 30px; letter-spacing: .3px; }
+  .headline { color: #d8e9fa; font-size: 15px; font-weight: 600; }
+  .contact {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 7px 18px;
+    margin-top: 15px;
+    color: #edf5fc;
+    font-size: 12px;
+  }
+  a { color: inherit; text-decoration: none; }
+  main { padding: 24px 38px 30px; }
+  section { margin-bottom: 19px; }
+  h2 {
+    color: var(--navy);
+    font-size: 14px;
+    text-transform: uppercase;
+    letter-spacing: 1.3px;
+    margin: 0 0 9px;
+    padding-bottom: 5px;
+    border-bottom: 1.5px solid var(--line);
+  }
+  p { margin: 0; font-size: 12.5px; }
+  .muted { color: var(--muted); }
+  .entry { margin-bottom: 9px; }
+  .entry-title { font-size: 13px; font-weight: 700; color: #203b59; }
+  .sub { color: var(--muted); font-size: 11.5px; margin: 2px 0 3px; }
+  ul { margin: 5px 0 0; padding-left: 17px; }
+  li { margin: 2px 0; font-size: 12px; }
+  .skills {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 7px 22px;
+  }
+  .skill-group strong { color: #203b59; font-size: 12px; }
+  .skill-group p { color: var(--muted); margin-top: 2px; }
+  .two-col { display: grid; grid-template-columns: 1fr 1fr; gap: 22px; }
+  .pill-list { color: var(--muted); font-size: 12px; }
+  footer {
+    padding: 9px 38px 15px;
+    color: #8492a2;
+    font-size: 10px;
+    border-top: 1px solid var(--line);
+  }
+  @media (max-width: 600px) {
+    body { padding: 0; background: #fff; }
+    .cv { box-shadow: none; }
+    header { padding: 25px 22px; }
+    main { padding: 21px 22px 26px; }
+    footer { padding-left: 22px; }
+    .two-col, .skills { grid-template-columns: 1fr; gap: 10px; }
+    h1 { font-size: 26px; }
+  }
+  @page { size: A4; margin: 12mm; }
+  @media print {
+    body { padding: 0; background: #fff; }
+    .cv { width: 100%; box-shadow: none; }
+    header { padding: 22px 30px 18px; print-color-adjust: exact; -webkit-print-color-adjust: exact; }
+    main { padding: 18px 30px 20px; }
+    footer { padding: 7px 30px 10px; }
+    a { text-decoration: none; }
+    section { break-inside: avoid; margin-bottom: 14px; }
+  }
+</style>
+</head>
+<body>
+<div class="cv">
+  <header>
+    <h1>Nada Yasser Abdellatif</h1>
+    <div class="headline">Artificial Intelligence Student | Cybersecurity Specialization</div>
+    <div class="contact">
+      <span>Minya El Qamh, Sharqia, Egypt</span>
+      <span><a href="tel:01270719237">01270719237</a></span>
+      <span><a href="mailto:nada_yasser15@icloud.com">nada_yasser15@icloud.com</a></span>
+      <span><a href="https://www.linkedin.com/in/nada-yasser-580379420" target="_blank" rel="noopener noreferrer">LinkedIn Profile</a></span>
+    </div>
+  </header>
+
+  <main>
+    <section>
+      <h2>Professional Summary</h2>
+      <p>Artificial Intelligence student at the Egyptian Russian University specializing in Cybersecurity. Building foundational knowledge in network security, Linux, cryptography, digital forensics, and web security through academic study and self-learning. Interested in developing practical skills and contributing to information security projects.</p>
+    </section>
+
+    <section>
+      <h2>Education</h2>
+      <div class="entry">
+        <div class="entry-title">Egyptian Russian University (ERU)</div>
+        <div class="sub">Faculty of Artificial Intelligence | Cybersecurity Specialization</div>
+        <p class="muted">Expected Graduation: 2027</p>
+      </div>
+    </section>
+
+    <section>
+      <h2>Technical Skills</h2>
+      <div class="skills">
+        <div class="skill-group"><strong>Cybersecurity</strong><p>Cybersecurity fundamentals, network security principles, web security concepts, digital forensics fundamentals</p></div>
+        <div class="skill-group"><strong>Systems & Networking</strong><p>Linux command line, file permissions, system administration basics, TCP/IP and networking fundamentals</p></div>
+        <div class="skill-group"><strong>Programming & Tools</strong><p>Python, C++, HTML</p></div>
+        <div class="skill-group"><strong>Security Concepts</strong><p>Cryptography concepts, encryption, hashing, password strength assessment</p></div>
+      </div>
+    </section>
+
+    <section>
+      <h2>Academic Projects</h2>
+      <div class="entry">
+        <div class="entry-title">Password Strength Checker</div>
+        <p>A browser-based demonstration that estimates password strength using length and character variety. Implemented with HTML, CSS, and JavaScript.</p>
+      </div>
+      <div class="entry">
+        <div class="entry-title">Academic Python & HTML Projects</div>
+        <p>Programming exercises and web page development completed as part of academic learning.</p>
+      </div>
+      <div class="entry">
+        <div class="entry-title">Graduation Project — Smart Infrastructure & Smart Cities</div>
+        <p>University graduation project focused on infrastructure and smart cities.</p>
+      </div>
+    </section>
+
+    <section>
+      <h2>Training & Certifications</h2>
+      <ul>
+        <li>CIB Bank Training</li>
+        <li>General Petroleum Authority Training</li>
+        <li>Python Certificate</li>
+        <li>IBM Certificate</li>
+      </ul>
+    </section>
+
+    <section class="two-col">
+      <div>
+        <h2>Soft Skills</h2>
+        <p class="pill-list">Teamwork · Communication · Problem Solving · Time Management · Critical Thinking · Self-Learning</p>
+      </div>
+      <div>
+        <h2>Languages</h2>
+        <p class="pill-list">Arabic — Native<br>English — Very Good</p>
+      </div>
+    </section>
+  </main>
+  <footer>Curriculum Vitae</footer>
+</div>
+</body>
+</html>
